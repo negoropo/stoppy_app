@@ -16471,3 +16471,610 @@ Future session policy:
 * Maintain comprehensive backend unit, PostgreSQL integration and Flutter tests
 * Do not activate incomplete paid registration or competitive execution functionality
 * Do not introduce unapproved gameplay, economy or pricing redesigns
+
+---
+
+## 🔄 Session Update
+
+### Session: Session 49 — Authoritative Knockout Execution Design
+
+### Status:
+
+✅ Completed — READY WITH EXPLICIT DEFERRED DEPENDENCIES
+
+---
+
+### 🎯 Objective
+
+Design and audit the complete server-authoritative Knockout competition execution architecture, extending the authenticated tournament catalog, paid registration infrastructure and financial guarantees completed in Sessions 47–48.
+
+Define the authoritative monthly tournament lifecycle, registration handoff, roster freeze, random bracket generation, duel scheduling, gameplay validation, exact scoring, repechage, advancement, champion determination, immutable history and financial cancellation procedures.
+
+Establish the required trust boundaries between Flutter gameplay and backend-validated competitive evidence, including deterministic gameplay reconstruction and recovery after interruptions.
+
+Approve the product policies governing tournament timing, participation, run validation, competitive results, exceptional lifecycle transitions and guaranteed refunds.
+
+Preserve the existing 25 GP registration cost, PostgreSQL transaction guarantees, GP ledger attribution, idempotency, uncertain-COMMIT recovery and restricted runtime permissions.
+
+Produce a complete, dependency-ordered implementation roadmap identifying technical feasibility proofs, persistence requirements, security controls, testing gates and unresolved operational dependencies.
+
+Keep all work strictly within architecture, review and planning scope. Preserve the existing repository implementation, Flutter mock runtime and disabled paid-registration feature gate.
+
+---
+
+### 📦 Deliverables
+
+* [x] Session 48 architecture and implementation baseline reviewed
+* [x] Existing Knockout game rules and mock behavior reviewed
+* [x] Backend authentication, registration and GP infrastructure reviewed
+* [x] PostgreSQL migrations 001–004 reviewed
+* [x] Flutter gameplay engine and submission contracts reviewed
+* [x] Existing authoritative versus client-controlled behavior distinguished
+* [x] Session 49 organized into six architecture and audit steps
+
+* [x] Step 1 — Architecture and Competition Rules Audit completed
+* [x] Step 2 — Authoritative Tournament Lifecycle & Calendar Design completed
+* [x] Step 2 — Final Design Consolidation completed
+* [x] Step 3 — Authoritative Knockout Bracket & Duel Design completed
+* [x] Step 3 — Final Design Consolidation completed
+* [x] Step 4 — Authoritative Run Validation & Scoring Design completed
+* [x] Step 4 — Final Design Consolidation completed
+* [x] Step 5 — Authoritative Settlement, Advancement & Persistence Design completed
+* [x] Step 5 — Final Design Consolidation completed
+* [x] Step 6 — Final Architecture Audit & Implementation Roadmap completed
+
+* [x] Lifecycle decisions L1–L5 approved
+* [x] Bracket and duel decisions B1–B6 approved
+* [x] Run validation decisions V1–V6 approved
+* [x] Settlement decisions S1–S8 approved
+* [x] Exceptional gameplay and lifecycle decisions S5.1–S5.6 approved
+
+* [x] Authoritative tournament completion source designed
+* [x] Europe/Lisbon registration handoff policy approved
+* [x] Registration opening on the civil day after qualifying terminal evidence approved
+* [x] Registration closing at the first midnight of the competition month approved
+* [x] Future scheduling constraint `opens < closes <= starts` approved
+* [x] Durable skipped-month handling designed
+* [x] Automatic continuation to the first viable future tournament month approved
+* [x] Definitive cancellation as a qualifying calendar handoff event approved
+* [x] UUID-preserving tournament postponement approved
+* [x] Seven-day mandatory suspension review policy approved
+* [x] Separate champion, no-champion and cancellation outcomes designed
+
+* [x] Verified paid-registration roster eligibility defined
+* [x] Minimum initial field of two participants approved
+* [x] Uniform server-authoritative random draw for every round approved
+* [x] Uniform bye allocation and opening bracket reduction designed
+* [x] Stable tournament, round, duel and draw identities designed
+* [x] Immutable publication of complete participant assignments designed
+* [x] Same-round repechage eligibility and ranking approved
+* [x] Fully inactive duelists included in repechage eligibility
+* [x] Persistent tied-duel vacancies included in repechage design
+* [x] Auditable server-random final repechage tie-break approved
+* [x] Unique advancement and incomplete-bracket continuation designed
+
+* [x] Server-authorized run attempt protocol designed
+* [x] Authoritative attempt ownership and duel binding designed
+* [x] Device-independent competitive gameplay rules approved
+* [x] Backend deterministic gameplay reconstruction selected
+* [x] Versioned gameplay configuration and randomness provenance designed
+* [x] Input transcript and immutable evidence receipt contract designed
+* [x] One-hour elapsed gameplay limit preserved
+* [x] No competitive advantage or continuation through advertisements approved
+* [x] Deterministic interruption recovery policy approved
+* [x] One actively playable attempt per player across devices approved
+* [x] Unlimited sequential runs within the authorized window preserved
+* [x] Complete pre-cutoff evidence admission required
+* [x] Validation of every timely admitted submission required
+* [x] Zero-point valid runs distinguished from inactivity
+* [x] No partial competitive score from round closure approved
+* [x] Late round opening with any positive remaining duration approved
+* [x] Original exclusive round closing cutoff preserved
+* [x] Durable evidence sealing and pending-validation blocking designed
+
+* [x] Exact best-runs-block scoring approved
+* [x] Exact competitive average comparison approved
+* [x] Best individual accepted run approved as ordinary duel tie-break
+* [x] Persistent ordinary ties classified without direct winners
+* [x] Valid zero-point evidence approved to defeat inactivity
+* [x] Strict direct-final-victory championship eligibility approved
+* [x] Legitimate completion without champion approved
+* [x] Immutable official results, opponents and advancement approved
+* [x] Knockout-only historical runs approved for repechage statistics
+* [x] Reproducible historical ranking snapshots designed
+* [x] Officially finalized assigned duels counted for both players
+* [x] Byes and repechage excluded from ordinary duel victories
+* [x] Champion-only Hall of Fame architecture designed
+* [x] Rebuildable player records and historical projections designed
+
+* [x] Full 25 GP cancellation refund requirement preserved
+* [x] Refund capacity reservation policy S6 approved
+* [x] Combined wallet balance and outstanding refund reserve invariant defined
+* [x] Atomic reservation creation with accepted paid registration designed
+* [x] Independent, attributed and idempotent refund operation designed
+* [x] Legacy liability reconciliation identified as a migration prerequisite
+* [x] GP write-path and privilege enforcement identified as activation prerequisites
+
+* [x] Final end-to-end architecture consistency audit completed
+* [x] Transaction ownership and lock ordering reviewed
+* [x] Publication, recovery and uncertain-COMMIT boundaries reviewed
+* [x] Required forward-only PostgreSQL migrations planned
+* [x] Deterministic gameplay parity proof identified as an early prerequisite
+* [x] Financial reservation integrity proof identified as a critical prerequisite
+* [x] Dependency-ordered implementation roadmap produced
+* [x] Flutter Simulator and physical-device verification boundaries identified
+* [x] Production activation and rollback gates defined
+* [x] Three deferred Session 48 MEDIUM findings retained
+* [x] No implementation changes performed
+* [x] No migrations introduced
+* [x] No documentation files modified by Codex
+* [x] No commits created
+* [x] Existing Flutter mock remains the default
+* [x] Public paid Knockout registration remains disabled
+* [x] Unsupported competitive backend routes remain unavailable
+* [x] Final Session 49 verdict: READY WITH EXPLICIT DEFERRED DEPENDENCIES
+
+---
+
+### 🛠️ Work Done
+
+* Completed Session 49 Step 1 — Architecture and Competition Rules Audit:
+  * Reviewed the completed Session 48 registration and tournament foundation
+  * Compared written Knockout rules with Flutter mock behavior
+  * Identified missing authoritative execution and persistence components
+  * Distinguished existing backend functionality from future client contracts
+  * Reviewed game scoring, progression, registration timing and historical statistics
+  * Identified gameplay trust-boundary and financial dependencies
+  * Organized the subsequent design work into independently reviewable steps
+
+* Completed Session 49 Step 2 — Authoritative Tournament Lifecycle & Calendar Design:
+  * Defined authoritative terminal evidence for tournament completion
+  * Approved monthly registration opening from the previous qualifying terminal event
+  * Required Europe/Lisbon civil-date calculations
+  * Defined registration closing at midnight on the first day of the competition month
+  * Approved the future schedule constraint `registration_opens_at < registration_closes_at <= starts_at`
+  * Defined the operator-authorized first tournament opening
+  * Designed durable month-skip dispositions
+  * Prohibited fabricated tournament completions and retroactive registration windows
+  * Preserved tournament UUID and paid registrations during postponement
+  * Distinguished definitive cancellation from legitimate completion without champion
+  * Preserved full 25 GP refund obligations on cancellation
+  * Defined consecutive civil-day round scheduling
+  * Identified trusted lifecycle ownership, transaction and calendar dependencies
+
+* Completed Session 49 Step 3 — Authoritative Knockout Bracket & Duel Design:
+  * Approved eligibility for all verified committed paid registrants
+  * Required a minimum of two eligible participants at initial roster freeze
+  * Defined cancellation and refunds for zero- or one-player initial fields
+  * Designed immutable frozen roster publication
+  * Approved fresh uniform server-controlled draws for every round
+  * Designed reproducible randomness provenance and draw identities
+  * Defined opening bracket reduction and uniform byes
+  * Designed unique participant assignment across duels and byes
+  * Defined same-round repechage eligibility and common ranking
+  * Included both participants of fully inactive duels in the candidate pool
+  * Approved historical run count, historical score average and account-age ranking criteria
+  * Approved reproducible random ordering for absolute repechage ties
+  * Required one advancement per participant and explicit unfilled vacancies
+  * Defined progression from the actual advancing field after incomplete rounds
+  * Prohibited automatic champion attribution based only on survivor count
+  * Approved late round publication with the original fixed closing midnight
+  * Approved irreversible official publication of competitive results
+  * Designed immutable result records and separate post-publication audit incidents
+
+* Completed Session 49 Step 4 — Authoritative Run Validation & Scoring Design:
+  * Audited Flutter's local level generation, animation, timing, geometry and PP calculation
+  * Identified the absence of an authoritative competitive run POST on the backend
+  * Confirmed that the existing Flutter final-score claim is not sufficient authoritative evidence
+  * Selected server-issued configuration and deterministic replay of gameplay input evidence
+  * Distinguished gameplay consistency verification from human-play assurance
+  * Approved uniform competitive geometry independently of physical screen dimensions
+  * Defined a future versioned headless gameplay simulation
+  * Identified the need for portable randomness, numeric representation and simulation timing
+  * Preserved the one-hour elapsed limit, including interruptions and background time
+  * Removed ad-dependent competitive continuation from the approved design
+  * Designed separate run-start, evidence-submission and status-recovery contracts
+  * Bound each attempt to authenticated player, published duel and authorized window
+  * Approved PostgreSQL-authoritative complete receipt admission before round cutoff
+  * Preserved existing qualifying receipts on retries after cutoff
+  * Required definitive validation for every timely admitted submission
+  * Prevented evidence sealing while required validations remain unresolved
+  * Designed immutable accepted-run and validation-outcome identities
+  * Approved exact mathematical comparison of best-runs-block averages
+  * Distinguished valid zero PP, invalid runs, inactivity and pending evidence
+  * Approved progressive anti-automation protection with explicit residual risk
+  * Identified cross-platform replay conformance as a mandatory implementation proof
+
+* Completed Session 49 Step 5 — Authoritative Settlement, Advancement & Persistence Design:
+  * Designed authoritative intake closure and immutable evidence sealing
+  * Required settlement to consume only sealed, validated evidence
+  * Defined exact duel score aggregates and selected accepted-run identities
+  * Approved higher best individual run as the first ordinary tie-break
+  * Defined tied duels without direct winners when all approved criteria remain equal
+  * Approved valid zero-point evidence defeating inactivity
+  * Included tied and inactive participants in the same-round repechage pool
+  * Permitted an eligible candidate to fill the vacancy created by their own tied duel
+  * Preserved unique candidate consumption and stable vacancy ordering
+  * Prohibited ordinary victories or champion titles from repechage alone
+  * Required a legitimate S1 direct win in a two-participant final for a championship
+  * Designed `completedWithChampion`, `completedWithoutChampion` and `cancelled` outcomes
+  * Approved Knockout-only authoritative historical statistics for repechage
+  * Excluded the current round from historical tie-break inputs
+  * Required stable historical snapshot membership and explicit missing-data handling
+  * Approved counting every officially finalized assigned duel for both players
+  * Excluded byes and repechage from ordinary wins and additional played-duel counts
+  * Designed immutable competition history and champion-only Hall of Fame
+  * Approved recovery of interrupted gameplay under the original attempt and clock
+  * Required normally completed runs and prohibited round-cutoff partial scoring
+  * Approved opening a delayed round with any positive remaining window
+  * Approved one active competitive attempt per player across all devices
+  * Approved suspension and authorized rescheduling after prolonged infrastructure failure
+  * Approved mandatory suspension review within seven days
+  * Approved recurring seven-day reviews after authorized extensions
+  * Approved reserved wallet capacity for every outstanding potentially refundable entry
+  * Designed full, independent 25 GP refund credits and reservation consumption
+  * Approved cancellation as a qualifying calendar handoff event
+  * Approved automatic skipping to the first future valid monthly tournament window
+  * Designed idempotent financial obligations, settlement and historical projections
+
+* Completed Session 49 Step 6 — Final Architecture Audit & Implementation Roadmap:
+  * Reviewed the complete approved L, B, V and S decision sets
+  * Audited the end-to-end paid-entry-to-settlement lifecycle
+  * Audited roster freeze, draw, attempt authorization and receipt boundaries
+  * Audited evidence validation, sealing and official publication
+  * Audited repechage, advancement, championship and no-champion outcomes
+  * Audited immutable competition history and player-record projections
+  * Audited cancellation, monthly handoff, skipped months and suspension
+  * Audited transaction ownership, lock ordering and uncertain-COMMIT recovery
+  * Identified the GP refund-capacity invariant as a critical activation dependency
+  * Confirmed current GP writers do not yet enforce refund reservations
+  * Identified legacy liability reconciliation and writer-privilege restrictions as prerequisites
+  * Identified animation-driven timing, local randomness and layout geometry as replay obstacles
+  * Recommended a headless Dart/backend known-answer proof before full implementation
+  * Confirmed midnight closes new evidence intake but not timely evidence validation
+  * Verified the approved rules do not require provisional competitive results
+  * Defined forward-only schema and API implementation sequencing
+  * Defined separate architecture, implementation, migration, verification and activation gates
+  * Produced twelve proposed implementation phases numbered 0–11
+  * Recommended early parallel gameplay parity and financial integrity work
+  * Identified remaining product, operational and technical blockers
+  * Confirmed no repository modifications or production activation during Session 49
+
+---
+
+### 📁 Files Changed
+
+No files were changed during Session 49.
+
+Session 49 was strictly limited to architecture analysis, product-policy decisions, security review, technical design and implementation planning.
+
+Relevant existing files reviewed included:
+
+* `docs/App_Dev_Status.md`
+* `docs/Game_Rules.md`
+* `docs/Architecture.md`
+* `docs/API_Plan.md`
+* `docs/Backend_Plan.md`
+* `docs/Persistence_Map.md`
+* `docs/Anti_Cheat_Plan.md`
+* `backend/src/app.ts`
+* `backend/src/transaction.ts`
+* `backend/src/economy/gp_executor.ts`
+* `backend/src/economy/gp_repository.ts`
+* `backend/src/knockout/knockout_tournament_catalog.ts`
+* `backend/src/knockout/knockout_registration_service.ts`
+* `backend/src/knockout/knockout_registration_repository.ts`
+* `backend/src/knockout/knockout_tournament_calendar.ts`
+* `backend/src/knockout/knockout_read_routes.ts`
+* `backend/migrations/002_auth_accounts_sessions.sql`
+* `backend/migrations/003_game_points_ledger.sql`
+* `backend/migrations/004_knockout_registration.sql`
+* `lib/features/game/game_screen.dart`
+* `lib/features/game/domain/level_generator.dart`
+* `lib/features/game/engine/game_collision_validator.dart`
+* `lib/features/game/engine/precision_point_calculator.dart`
+* `lib/features/knockout/data/mock_knockout_repository.dart`
+* `lib/features/knockout/data/backend/backend_knockout_repository.dart`
+* `lib/features/knockout/data/backend/knockout_registration_attempt_store.dart`
+* `lib/features/knockout/domain/services/knockout_duel_score_calculator.dart`
+* `lib/features/knockout/domain/services/knockout_repechage_selector.dart`
+
+No new PostgreSQL migrations were created.
+
+Migrations 001–004 and their checksums remained unchanged.
+
+No implementation files, tests or documentation were modified.
+
+No commit or push was performed during the reported Session 49 work.
+
+---
+
+### ⚠️ Notes / Decisions
+
+* Session 49 is complete within its agreed architecture and design-only scope.
+* Final verdict: READY WITH EXPLICIT DEFERRED DEPENDENCIES.
+* The approved architecture is not equivalent to implemented competitive functionality.
+* No authoritative Knockout execution engine was implemented during this session.
+* No real bracket, run-validation, settlement or championship persistence was introduced.
+* No existing PostgreSQL migration was modified.
+* Flutter mock remains the default runtime.
+* Paid registration remains disabled by default and restricted to controlled test injection.
+* Competitive HTTP endpoints remain unavailable.
+* Existing unsupported competitive projections continue to return explicit `501` responses.
+* The 25 GP registration cost remains unchanged.
+* The future registration schedule requires a forward migration supporting `opens < closes <= starts`.
+* The existing strict `opens < closes < starts` constraint remains implemented until migration.
+* Calendar handoff must be derived from qualifying committed terminal evidence.
+* Definitive cancellation is now an approved qualifying handoff source.
+* Skipped months must have durable evidence and cannot represent fabricated completed tournaments.
+* Tournament postponement preserves UUID, paid registration and published competitive evidence.
+* Round schedules use Europe/Lisbon civil days.
+* Late publication may shorten the competitive window without extending the closing cutoff.
+* No minimum remaining duration is required for late round opening.
+* A round with no positive remaining window cannot be opened retroactively.
+* All timely admitted runs must receive definitive validation.
+* Infrastructure failure alone cannot invalidate timely competitive evidence.
+* Official result publication requires completed validation and a sealed evidence set.
+* Official scores, winners, advancement, opponents and titles are immutable after publication.
+* Competitive runs require prior authoritative attempt authorization.
+* Client-submitted scores and wall timestamps are not authoritative.
+* Backend deterministic replay is approved but not implemented or independently proven.
+* Competitive geometry and simulation timing must be device-independent.
+* Competitive runs retain the one-hour elapsed cap and level-60 limit.
+* Interruptions do not suspend or reset the one-hour clock.
+* Recovery of interrupted runs requires verifiable original state and input history.
+* Only one actively playable competitive attempt per player is permitted.
+* Unlimited sequential runs remain allowed within the authorized window.
+* No run receives partial PP solely because its round closes.
+* New competitive evidence must obtain qualifying receipt admission before exclusive round closure.
+* A previously committed receipt may be recovered after the cutoff.
+* Rejected runs do not become valid zero-point runs.
+* Valid zero-point runs count as legitimate competitive evidence.
+* Best-runs-block scoring uses exact averages without pre-comparison rounding.
+* Ordinary duels use highest individual accepted run to break exact-average ties.
+* Ordinary ties can remain without a direct winner.
+* Repescagem may fill a no-winner vacancy without creating an ordinary win.
+* Repechage rankings use only qualifying same-round candidates.
+* Repechage historical statistics use earlier authoritative Knockout rounds only.
+* A championship requires a legitimate direct win in a two-participant final.
+* A tournament can legitimately complete without champion.
+* Byes and repechage do not count as ordinary duel victories.
+* Officially finalized head-to-head duels count as played for both assigned players.
+* Historical records and Hall of Fame must derive from immutable authoritative facts.
+* Seven-day suspension reviews do not trigger automatic cancellation.
+* A suspended tournament requires an authorized reschedule, extension or cancellation decision.
+* Cancellation requires full independently attributed 25 GP refunds.
+* Refund obligations must remain durable until actually satisfied.
+* Each potentially refundable paid entry must reserve sufficient GP wallet capacity.
+* The approved wallet invariant is `balance + outstanding reserve <= wallet ceiling`.
+* Current GP infrastructure does not yet enforce the reserved-capacity invariant.
+* All GP writers and database privileges must be audited before paid activation.
+* Existing balances and refund liabilities require migration-time reconciliation.
+* An unresolved or uncertain financial operation must not be automatically retried.
+* No partial refunds or duplicate credits are permitted.
+* Public paid registration activation requires separate authorization.
+* Competitive endpoint activation requires separate authorization.
+* Store submission readiness is not established by this architecture session.
+
+Remaining product and operational decisions:
+
+1. **Seven-day suspension timing:** Confirm seven elapsed 24-hour days versus Lisbon civil days and the anchor for repeated reviews.
+2. **Suspension escalation:** Define precise operational triggers, responsible operator authority and authorized rescheduling/cancellation criteria.
+3. **Interrupted gameplay behavior:** Specify deterministic phase progression during absence and the precise failure behavior when state reconstruction is impossible.
+4. **Post-cap delivery:** Confirm that a legally finalized run can be submitted after its personal one-hour cap, provided receipt admission occurs before the round's fixed cutoff.
+5. **Historical evidence gaps:** Preserve ranking holds when authoritative coverage is incomplete and specify any future exceptional fallback through separate approval.
+6. **Participation reporting:** Decide how post-play tournament cancellations affect headline participation totals.
+7. **Final-only ranking:** Decide whether an informational, non-advancing repechage ranking is required for an inactive or tied final.
+
+Critical engineering and verification dependencies:
+
+* Establish a portable versioned headless gameplay specification.
+* Prove deterministic parity between Dart and the backend using canonical known-answer vectors.
+* Prove deterministic interruption and restart recovery.
+* Implement and verify authoritative start, receipt, validation and status operations.
+* Implement immutable evidence sealing and round settlement.
+* Implement complete roster, draw, duel and advancement persistence.
+* Implement S6 refund reservation creation and full-credit execution.
+* Prove all GP writers enforce the reserved-capacity invariant.
+* Reconcile existing liability states and balances before financial cutover.
+* Verify production PostgreSQL privileges and deployed database roles.
+* Complete concurrent transaction, timeout, DST and unknown-COMMIT tests.
+* Complete Flutter Simulator and physical-device end-to-end verification.
+* Perform a separate security and production activation review.
+
+Deferred Session 48 MEDIUM findings still requiring resolution before paid-registration activation:
+
+1. **Server-side target binding after rollback:** Prevent an unresolved original idempotency key from being used against a changed tournament target after rollback.
+2. **Canonical backend recovery identity:** Normalize backend identity while safely preserving previously stored Flutter pending attempts.
+3. **Contradictory API envelopes:** Reject responses combining incompatible success and error states without clearing pending recovery information.
+
+---
+
+### 🧪 Validation
+
+* [x] Step 1 — Architecture and Competition Rules Audit completed
+* [x] Step 2 — Lifecycle and Calendar Design reviewed and consolidated
+* [x] Step 3 — Bracket and Duel Design reviewed and consolidated
+* [x] Step 4 — Run Validation and Scoring Design reviewed and consolidated
+* [x] Step 5 — Settlement and Persistence Design reviewed and consolidated
+* [x] Step 6 — Final Architecture Audit completed
+* [x] All approved L, B, V and S policies included in consistency review
+* [x] End-to-end authoritative competition state transitions audited
+* [x] Transaction and financial safety boundaries reviewed
+* [x] Registration and competition cutoff interactions reviewed
+* [x] Uniform draw and opening bracket arithmetic checked
+* [x] Same-round repechage and tie behavior reviewed
+* [x] Exact scoring examples and block-selection boundaries checked
+* [x] Champion and no-champion terminal rules reviewed
+* [x] Calendar month skipping and DST arithmetic checked
+* [x] GP refund reserve arithmetic and ceiling examples checked
+* [x] Legacy over-capacity liability scenario analyzed
+* [x] Known-answer gameplay parity proof plan defined
+* [x] PostgreSQL and Flutter integration test requirements identified
+* [x] Security and production activation blockers documented
+* [x] Backend typecheck reported as passed
+* [x] Backend unit tests reported as passed — 116 tests
+* [x] `flutter analyze` reported no issues
+* [x] Flutter test suite reported as passed — 655 tests
+* [x] `git diff --check` reported as passed
+* [x] Initial and final Git status reported clean
+* [x] No files modified during Session 49
+
+Final automated validation results reported by Codex:
+
+* Backend typecheck — passed
+* Backend unit tests — **116 passed**
+* Flutter analysis — no issues
+* Flutter tests — **655 passed**
+* `git diff --check` — passed
+* Total unit and Flutter tests rerun — **771 passed, 0 failed**
+
+Validation limitations:
+
+* PostgreSQL integration tests were not rerun during Session 49.
+* The 142 PostgreSQL integration tests passed in the prior Session 48 baseline.
+* Backend build was not independently verified in the final Step 6 audit.
+* Deterministic Dart/backend replay parity was not tested.
+* No authoritative competition integration tests were executed.
+* No refund reservation or concurrency implementation tests were executed.
+* No Flutter Simulator or physical-device trials were performed in Session 49.
+* Production PostgreSQL grants and deployment credentials remain unverified.
+
+Final audit outcome:
+
+**READY WITH EXPLICIT DEFERRED DEPENDENCIES**
+
+Session 49 is accepted as complete for architecture design and planning only.
+
+---
+
+### 📌 Next Session
+
+**Proposed:** Session 50 — Knockout Implementation Foundations: Policy Contracts, Calendar Compatibility & Deterministic Gameplay Proof
+
+Planned focus (to confirm when opening the next session):
+
+* [ ] Review the approved Session 49 architecture and implementation roadmap
+* [ ] Confirm remaining policies required for the initial implementation slices
+* [ ] Establish versioned authoritative execution and timing contracts
+* [ ] Define explicit technical acceptance gates for each implementation slice
+* [ ] Preserve the existing Session 48 implementation baseline
+* [ ] Prepare forward-only compatibility for `registration_opens_at < registration_closes_at <= starts_at`
+* [ ] Update backend calendar validators and compatible Flutter readers
+* [ ] Design and introduce authoritative calendar and lifecycle persistence incrementally
+* [ ] Identify and reconcile legacy GP refund liabilities
+* [ ] Inventory all GP balance writers and database privileges
+* [ ] Prepare reservation-aware GP persistence and transaction boundaries
+* [ ] Begin a portable headless gameplay specification
+* [ ] Define canonical geometry, deterministic randomness and integer or fixed-point simulation timing
+* [ ] Build an initial Dart/backend known-answer replay corpus
+* [ ] Verify deterministic intermediate state and PP agreement in isolation
+* [ ] Preserve current Flutter mock and unrelated gameplay modes
+* [ ] Keep public paid registration disabled
+* [ ] Keep competitive HTTP routes unavailable
+* [ ] Require tests and independent review before each subsequent implementation step
+* [ ] Carry forward all unresolved production and activation blockers
+
+Session boundary:
+
+* Session 50 must not assume Session 49 architecture is already implemented.
+* Do not enable paid registration or competitive routes during initial foundation work.
+* Do not modify migrations 001–004 or their checksums.
+* Do not bypass historical GP ledger or idempotency constraints.
+* Do not weaken the approved V3 receipt cutoff, V4 validation requirements or B6 finality.
+* Do not treat client-reported PP, timestamps or gameplay results as authoritative.
+* Do not introduce unapproved changes to the existing mock or League experience.
+* Require separate authorization for financial migration cutover and production activation.
+
+---
+
+### 📊 Progress Update
+
+* ✅ Sessions 1–45 — Completed, including intermediate refinement sessions and superseded functionality
+* ✅ Session 46 — Backend Player Profile + Game Points Persistence Foundation
+* ✅ Session 47 — Backend GP Business Integration Readiness + Authoritative Run Validation Planning
+* ✅ Session 48 — Backend Knockout Tournament Lifecycle and Registration API Readiness
+* ✅ Session 49 — Authoritative Knockout Execution Design
+* ⏳ Session 50 — Knockout Implementation Foundations: Policy Contracts, Calendar Compatibility & Deterministic Gameplay Proof (proposed)
+
+---
+
+### 🧭 Current State
+
+Last completed session: **Session 49 — Authoritative Knockout Execution Design**
+
+Status: **Completed ✅ — READY WITH EXPLICIT DEFERRED DEPENDENCIES**
+
+Next proposed session: **Session 50 — Knockout Implementation Foundations: Policy Contracts, Calendar Compatibility & Deterministic Gameplay Proof**
+
+Current backend and competition state:
+
+* Node.js 24, TypeScript and Fastify backend foundation implemented
+* PostgreSQL connection, transaction and migration infrastructure implemented
+* Backend authentication and persisted-session verification implemented
+* Server-authoritative authenticated player identity implemented
+* PostgreSQL GP economy, ledger and mutation persistence implemented
+* Transaction-bound GP executor and existing financial idempotency implemented
+* PostgreSQL Knockout registration persistence introduced through migration 004
+* Operator-only tournament provisioning implemented
+* Limited registration opening and closure transitions implemented
+* Atomic 25 GP paid registration service implemented
+* Historical financial and business replay behavior preserved
+* Authenticated tournament discovery and registration reads implemented
+* Separate competition and registration tournament selection supported
+* Flutter durable pending-registration recovery implemented
+* Paid registration HTTP adapter implemented but disabled by default
+* Paid test route restricted to injection-only execution
+* Competitive reads remain unavailable where authoritative evidence is missing
+* Flutter backend mode remains opt-in
+* Flutter mock runtime remains the default
+* Session 49 lifecycle and calendar architecture approved
+* Session 49 bracket, duel and repechage architecture approved
+* Session 49 deterministic gameplay validation architecture approved
+* Session 49 exact scoring and settlement architecture approved
+* Session 49 championship and historical record policies approved
+* Session 49 cancellation, suspension, refund and handoff policies approved
+* Session 49 final architecture audit and implementation roadmap completed
+* Calendar equality constraint remains unimplemented
+* Automatic tournament handoff and month skipping remain unimplemented
+* Tournament suspension and recurring review remain unimplemented
+* Refund reservation and cancellation credit execution remain unimplemented
+* Authoritative frozen roster and bracket persistence remain unimplemented
+* Authoritative duel publication and progression remain unimplemented
+* Server-authoritative run attempts and evidence validation remain unimplemented
+* Deterministic cross-platform gameplay replay remains unimplemented and unproven
+* Evidence sealing and immutable competitive settlement remain unimplemented
+* Championship persistence and Hall of Fame remain unimplemented
+* Historical player-statistic projections remain unimplemented
+* The three Session 48 MEDIUM activation findings remain unresolved
+* Production GP reservation integrity remains unverified
+* Production PostgreSQL roles, grants and migration rollout remain unverified
+* Physical-device and full competitive end-to-end testing remain pending
+* Paid-registration production activation remains prohibited
+* Competitive backend endpoint activation remains prohibited
+* Store submission readiness has not been established
+
+Future session policy:
+
+* Keep implementation sessions narrowly scoped and independently testable
+* Use the Session 49 architecture as the approved design baseline
+* Preserve all approved L1–L5, B1–B6, V1–V6 and S1–S8 decisions
+* Resolve remaining policies before dependent implementation approvals
+* Prioritize deterministic gameplay feasibility and refund integrity proofs
+* Preserve transaction-bound GP mutation ownership and ledger attribution
+* Preserve durable idempotency and explicit uncertain-COMMIT reconciliation
+* Enforce authoritative tournament, round, duel and player identities
+* Keep backend validation independent of client-reported scores
+* Require exact competitive scoring and immutable published results
+* Keep all timely receipt validation mandatory before official settlement
+* Enforce one active competitive attempt per player across devices
+* Preserve original attempt timing across interruption and recovery
+* Preserve Europe/Lisbon civil-date and DST correctness
+* Implement forward-only PostgreSQL migrations without changing applied checksums
+* Resolve the three deferred Session 48 MEDIUM findings before paid activation
+* Reconcile all outstanding refund liabilities and restrict GP writer privileges
+* Keep existing mock functionality as the default until authoritative execution is ready
+* Validate Flutter and backend integration before exposing competitive features
+* Require PostgreSQL concurrency, device, recovery and load testing
+* Keep production activation and Store submission as separate approval decisions
+* Do not claim completion of functionality based solely on approved architecture
